@@ -1,8 +1,7 @@
 name: Farm of Exile
 headline: Compare currency farming strategies by profit per hour with live prices
-description: Currency farming guides with setup costs, expected drops and
-  profit per hour, recalculated from live economy prices and tracked over
-  time.
+description: Currency farming guides with setup costs, expected drops and profit
+  per hour, recalculated from live economy prices and tracked over time.
 url: https://farmofexile.com/
 games:
   - poe1
